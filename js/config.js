@@ -23,24 +23,8 @@ window.MC_CONFIG = {
     apiKey: "",
     placeQuery: "Man Cave Barber Studio, 3678 Chemin de Chambly, Longueuil, QC J4L 1N8",
     reviewsUrl: "https://www.google.com/maps/search/?api=1&query=Man+Cave+Barber+Studio+3678+Chemin+de+Chambly+Longueuil",
-    // Reviews from the shop's Google page, shown even without an API key (live reviews are added after these).
-    featured: [
-      {
-        name: "Cristian Navarro",
-        rating: 5,
-        text: "I had probably the best haircut that I ever had in my life with Jesus. He really takes his time and does not rush through things. The price is extremely fair and I am changing barbers from now on.\n\nAmazing place!",
-      },
-      {
-        name: "Maxim Velisco",
-        rating: 5,
-        text: "Came in for a fresh haircut, left with a new outlook on life. Staff is very affectionate, professional and caring. The haircuts themselves are excellent, true craftsmanship created by artists, not barbers. Price is 100% fair for the quality of service, so much so that they might even be undercharging customers. Amidst so many barbershops, this one is truly an underrated hidden gem hiding in plain sight. Will 100% come back again.",
-      },
-      {
-        name: "",
-        rating: 5,
-        text: "I received an excellent haircut at this barbershop.",
-      },
-    ],
+    // Reviews come live from Google (with attribution) once an API key is added; none are copied into the site.
+    featured: [],
     minStars: 4,
     max: 6,
   },
